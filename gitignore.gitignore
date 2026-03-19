@@ -1,0 +1,10 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+
+# Base de datos local (opcional, pero buena práctica)
+*.db
+
+# Librerías de React
+frontend/node_modules/
+frontend/dist/
